@@ -10,7 +10,7 @@
 
 ```bash
 curl -s -X POST https://pristinedetailers.com.au/api/agent/publish-post \
-  -H 'Authorization: Bearer 905c97942515b268927e9b8519272c1d025cea2c67df5ef6042e73aa292aacc9' \
+  -H 'Authorization: Bearer <PUBLISH_API_TOKEN>' \
   -H 'Content-Type: application/json' \
   -d @/tmp/article.json
 ```
