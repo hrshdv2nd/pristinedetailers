@@ -12,7 +12,7 @@
 **Publish command to run manually:**
 ```bash
 curl -s -X POST https://pristinedetailers.com.au/api/agent/publish-post \
-  -H 'Authorization: Bearer 905c97942515b268927e9b8519272c1d025cea2c67df5ef6042e73aa292aacc9' \
+  -H 'Authorization: Bearer <AGENT_API_TOKEN>' \
   -H 'Content-Type: application/json' \
   -d @.agents/reports/jordan-draft-2026-12-14-body.json
 ```
